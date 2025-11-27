@@ -1,0 +1,120 @@
+{
+  "node": {
+    "401116b1f6d16bde48bb92bc1bb9a01456ffaa37a4": {
+      "workers": {
+        "app/categorias/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%22401116b1f6d16bde48bb92bc1bb9a01456ffaa37a4%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/categorias/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\app\\categorias\\page.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "4071cc1dd100743f9033a3d48e9583325e65eb5b34": {
+      "workers": {
+        "app/categorias/novo/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cnovo%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%224071cc1dd100743f9033a3d48e9583325e65eb5b34%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cnovo%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/categorias/novo/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\app\\categorias\\novo\\page.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "0047d5cc521c02664078d3968253043c77be3f9306": {
+      "workers": {
+        "app/categorias/edita/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%224047d5cc521c02664078d3968253043c77be3f9306%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/categorias/edita/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\app\\categorias\\edita\\page.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "4047d5cc521c02664078d3968253043c77be3f9306": {
+      "workers": {
+        "app/categorias/edita/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%224047d5cc521c02664078d3968253043c77be3f9306%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/categorias/edita/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\app\\categorias\\edita\\page.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "401fd30d059e5164c01b15afae8fa786dc2220a350": {
+      "workers": {
+        "app/categorias/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%22401116b1f6d16bde48bb92bc1bb9a01456ffaa37a4%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/categorias/edita/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%224047d5cc521c02664078d3968253043c77be3f9306%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/categorias/page": "rsc",
+        "app/categorias/edita/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\database\\tables.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "001fd30d059e5164c01b15afae8fa786dc2220a350": {
+      "workers": {
+        "app/categorias/edita/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%224047d5cc521c02664078d3968253043c77be3f9306%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cedita%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/categorias/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%22401116b1f6d16bde48bb92bc1bb9a01456ffaa37a4%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Ccategorias%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/categorias/edita/page": "rsc",
+        "app/categorias/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\database\\tables.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "401883c524ad89f87fd16f8a03fd4c6a798d9c347a": {
+      "workers": {
+        "app/funcionarios/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Cfuncionarios%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%22401883c524ad89f87fd16f8a03fd4c6a798d9c347a%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Cfuncionarios%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/funcionarios/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\app\\funcionarios\\page.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "402bdbc3417b7d7173efc57dee45c57eb427c372e7": {
+      "workers": {
+        "app/funcionarios/edita/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Cfuncionarios%5C%5Cedita%5C%5Cpage.js%22%2C%5B%7B%22id%22%3A%22402bdbc3417b7d7173efc57dee45c57eb427c372e7%22%2C%22exportedName%22%3A%22%24%24RSC_SERVER_ACTION_0%22%2C%22filename%22%3A%22..%2FC%3A%5C%5Cxampp%5C%5Chtdocs%5C%5Cdb_filmes%5C%5Capp%5C%5Cfuncionarios%5C%5Cedita%5C%5Cpage.js%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/funcionarios/edita/page": "rsc"
+      },
+      "filename": "../C:\\xampp\\htdocs\\db_filmes\\app\\funcionarios\\edita\\page.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "HcnXznv0XA5E3HkXgCb1VIGDq6jv+xxpPiikXbiQQ8w="
+}

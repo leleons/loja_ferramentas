@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/categorias/page": "app/categorias/page.js",
+  "/categorias/edita/page": "app/categorias/edita/page.js",
+  "/funcionarios/page": "app/funcionarios/page.js",
+  "/funcionarios/edita/page": "app/funcionarios/edita/page.js"
+}

@@ -1,0 +1,114 @@
+/*!************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./app/global.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************/
+/* Fundo estilo Minecraft */
+body {
+    font-family: "Press Start 2P", cursive, Arial, sans-serif;
+    background: linear-gradient(#3c8527, #2e6b1f);
+    color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; /* Centraliza horizontal */
+    align-items: center;     /* Centraliza vertical */
+    text-align: center;
+  }
+  
+  /* Container centralizado */
+  main {
+    background: #6b4f1f;
+    border: 6px solid #3c8527;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 6px 6px #000;
+    width: 80%;
+    max-width: 900px;
+  }
+  
+  /* Títulos grandes estilo Minecraft */
+  h1, h2, h3 {
+    font-size: 28px;
+    color: #fff;
+    background: #2e6b1f;
+    padding: 15px;
+    border: 5px solid #6b4f1f;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px #000;
+  }
+  
+  /* Links */
+  a {
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    padding: 10px 20px;
+    background: #3c8527;
+    border: 4px solid #2e6b1f;
+    color: #ffd700;
+    text-decoration: none;
+    box-shadow: 3px 3px #000;
+  }
+  a:hover {
+    background: #2e6b1f;
+    color: #fff;
+    text-shadow: 1px 1px #000;
+  }
+  
+  /* Tabelas maiores */
+  table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #6b4f1f;
+    color: #fff;
+    font-size: 16px;
+    box-shadow: 5px 5px #000;
+  }
+  
+  th, td {
+    border: 3px solid #3c8527;
+    padding: 15px 25px;
+  }
+  
+  th {
+    background: #2e6b1f;
+    font-size: 18px;
+  }
+  
+  /* Inputs maiores */
+  input[type="text"], input[type="date"], input[type="number"] {
+    padding: 12px;
+    font-size: 16px;
+    border: 4px solid #6b4f1f;
+    background: #2e6b1f;
+    color: #fff;
+    margin: 10px 0;
+    width: 80%;
+    max-width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Botões maiores estilo bloco */
+  button {
+    background: #3c8527;
+    color: #fff;
+    padding: 15px 30px;
+    border: 4px solid #2e6b1f;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: "Press Start 2P", cursive;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-top: 15px;
+    box-shadow: 4px 4px #000;
+  }
+  
+  button:hover {
+    background: #2e6b1f;
+    color: #ffd700;
+  }
+
+
+
