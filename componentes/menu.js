@@ -17,6 +17,8 @@ function Menu() {
                 <a href="/vendas">Vendas</a>
                 <br/> 
                 <a href="/categorias">Categorias</a>
+                <br/>
+                <a href="/usuarios_sistema">Usuarios do sistema</a>
             </ul>
 
         </nav>
