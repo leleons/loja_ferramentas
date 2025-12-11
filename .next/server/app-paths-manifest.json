@@ -1,10 +1,7 @@
 {
-  "/usuarios_sistema/page": "app/usuarios_sistema/page.js",
   "/clientes/page": "app/clientes/page.js",
-  "/funcionarios/page": "app/funcionarios/page.js",
-  "/funcionarios/novo/page": "app/funcionarios/novo/page.js",
+  "/usuarios_sistema/page": "app/usuarios_sistema/page.js",
   "/page": "app/page.js",
   "/produtos/page": "app/produtos/page.js",
-  "/vendas/page": "app/vendas/page.js",
-  "/categorias/page": "app/categorias/page.js"
+  "/vendas/page": "app/vendas/page.js"
 }
